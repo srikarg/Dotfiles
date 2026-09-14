@@ -3,3 +3,7 @@ node = "24"
 "npm:@opencode/cli" = { version = "latest", allow_builds = ["@opencode/cli"] }
 "npm:npm-check-updates" = "latest"
 pnpm = "latest"
+
+[settings]
+[settings.npm]
+package_manager = "pnpm"
