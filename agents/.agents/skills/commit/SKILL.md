@@ -64,8 +64,8 @@ local commits. Preserve unrelated work and account for every in-scope hunk.
      subject alone does not make the why clear.
    - If a hook fails or changes files, inspect the resulting index and worktree
      diff before fixing or accepting the commit.
-   Completion: the new commit exists and `git show HEAD` matches exactly the
-   intended group.
+     Completion: the new commit exists and `git show HEAD` matches exactly the
+     intended group.
 
 6. **Reconcile the result.** Run `git log --oneline -n <N>` where `N` is the
    number of commits created, then run `git status --short` and compare it with
