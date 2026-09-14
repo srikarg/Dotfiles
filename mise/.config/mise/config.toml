@@ -1,5 +1,6 @@
 [tools]
 node = "24"
+"npm:@mermaid-js/mermaid-cli" = "latest"
 "npm:@opencode/cli" = { version = "latest", allow_builds = ["@opencode/cli"] }
 "npm:npm-check-updates" = "latest"
 pnpm = "latest"
