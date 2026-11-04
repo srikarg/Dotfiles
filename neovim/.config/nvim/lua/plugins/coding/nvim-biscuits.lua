@@ -1,6 +1,8 @@
 return {
   'code-biscuits/nvim-biscuits',
 
+  enabled = true,
+
   event = 'VeryLazy',
 
   dependencies = {
