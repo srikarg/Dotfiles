@@ -7,7 +7,7 @@ font-size = 18
 # Ghostty measures scrollback in bytes rather than lines.
 scrollback-limit = 200000000
 
-macos-titlebar-style = hidden
+macos-titlebar-style = transparent
 macos-non-native-fullscreen = false
 macos-option-as-alt = true
 
@@ -19,3 +19,7 @@ keybind = super+shift+j=text:\x00\x54
 # Alt+Shift+[ / Alt+Shift+] 
 keybind = alt+shift+bracket_left=text:\x1b{
 keybind = alt+shift+bracket_right=text:\x1b}
+
+window-new-tab-position = end
+window-padding-x = 20
+window-padding-y = 0
