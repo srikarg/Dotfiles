@@ -84,3 +84,9 @@ if vim.fn.has('nvim-0.13') == 1 then
     vim.cmd('TmuxNavigateRight')
   end, { desc = 'Default CTRL-L or Navigate to Window on the Right' })
 end
+
+vim.keymap.set('n', '<leader>cP', function()
+  local rel_path = vim.fn.expand('%:.')
+  vim.fn.setreg('+', rel_path)
+  vim.notify('Copied relative path: ' .. rel_path)
+end, { desc = 'Copy relative path to clipboard' })
