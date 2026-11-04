@@ -27,12 +27,24 @@
     "thinking": "hide",
     "markdown": "rendered",
     "grouping": "auto",
-    "image_preview": true
+    "image_preview": true,
+    "new_location": "inherit",
+    "terminal": false,
+    "permissions": "prompt",
+    "verbosity": "low"
   },
   "animations": true,
   "tabs": {
     "layout": "vertical",
     "enabled": true,
-    "scope": "cwd"
+    "scope": "cwd",
+    "indicators": "status",
+    "mode": "on"
+  },
+  "prompt": {
+    "paste": "compact"
+  },
+  "terminal": {
+    "copy": "select"
   }
 }
