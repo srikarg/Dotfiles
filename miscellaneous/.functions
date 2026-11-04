@@ -251,3 +251,13 @@ function brewup() {
   brew doctor
   brew bundle dump --force --brews --casks --taps --mas --file "$HOME/.Dotfiles/homebrew/.Brewfile"
 }
+
+# Copies a markdown file to the clipboard as rich text
+# Usage: mdcopy path/to/file.md
+function mdcopy() {
+  [ -f "$1" ] || {
+    echo "Usage: mdcopy <markdown-file>" >&2
+    return 1
+  }
+  pandoc "$1" -s -t rtf | pbcopy -Prefer rtf && echo "Copied $1 to clipboard as rich text"
+}
