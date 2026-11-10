@@ -90,3 +90,9 @@ vim.keymap.set('n', '<leader>cP', function()
   vim.fn.setreg('+', rel_path)
   vim.notify('Copied relative path: ' .. rel_path)
 end, { desc = 'Copy relative path to clipboard' })
+
+-- Add a Cmd+S keymap to save, like LazyVim's <C-s>.
+-- Outside tmux: Cmd+S arrives as <D-s>.
+-- Inside tmux: tmux can't pass the Cmd (Super) key, so it sends Alt+S (<M-s>).
+vim.keymap.set({ 'i', 'x', 'n', 's' }, '<D-s>', '<cmd>w<cr><esc>', { desc = 'Save File' })
+vim.keymap.set({ 'i', 'x', 'n', 's' }, '<M-s>', '<cmd>w<cr><esc>', { desc = 'Save File' })
