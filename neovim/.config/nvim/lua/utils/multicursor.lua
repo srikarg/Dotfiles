@@ -17,10 +17,4 @@ function M.has_multi_cursor_at_position(position)
   return #vim.api.nvim_buf_get_extmarks(0, multi_cursor_namespace, position, position, { limit = 1 }) > 0
 end
 
---- Remove every multicursor in the current buffer.
----@return nil
-function M.clear_multi_cursors_in_buffer()
-  vim.api.nvim_buf_clear_namespace(0, multi_cursor_namespace, 0, -1)
-end
-
 return M

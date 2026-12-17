@@ -68,21 +68,6 @@ if vim.fn.has('nvim-0.13') == 1 then
     -- 1q=: enable follow mode (edits replay at all cursors).
     vim.cmd('normal! Qn1q=')
   end, { desc = 'Add multicursor at next occurrence of word under cursor' })
-
-  -- If multicursors are active, make <C-l> trigger the default CTRL-L behavior
-  -- of nvim (nohlsearch, diffupdate, clear cursors, redraw).
-  --
-  -- Else, navigate to the window on the right using the
-  -- `christoomey/vim-tmux-navigator` plugin
-  vim.keymap.set({ 'n', 'x' }, '<C-l>', function()
-    if multi_cursor_utils.has_multi_cursor_in_buffer() then
-      vim.cmd('nohlsearch | diffupdate')
-      multi_cursor_utils.clear_multi_cursors_in_buffer()
-      vim.api.nvim_feedkeys(vim.keycode('<C-L>'), 'n', false)
-      return
-    end
-    vim.cmd('TmuxNavigateRight')
-  end, { desc = 'Default CTRL-L or Navigate to Window on the Right' })
 end
 
 vim.keymap.set('n', '<leader>cP', function()
