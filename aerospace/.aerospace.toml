@@ -4,6 +4,10 @@
 # Config version
 config-version = 2
 
+# Support native tabs (such as Ghostty terminal tabs):
+# https://github.com/nikitabobko/AeroSpace/issues/68#issuecomment-7594233230
+experimental-native-tabs = true
+
 # You can use it to add commands that run after AeroSpace startup.
 # 'after-startup-command' is run after 'after-login-command'
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
